@@ -10,7 +10,7 @@ The main principle of the state component is that the parent class(Character) is
 
 ## IMovement
 ### setUp()
-This method is called every time that 
+This method is called every time that the movement was changed from the current one to this one.
 ### move(Vector3 direction)
 s
 ### changeMovement(MovementEnum movement)
