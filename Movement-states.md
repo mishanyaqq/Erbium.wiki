@@ -1,7 +1,6 @@
 # Movement state 
 Movement is the most important part of Erbium. I used [state design pattern(https://sourcemaking.com/design_patterns/state) so it's much easier to control the current movement and to switch between them.
 
-
 The character has a movement component, which is changing constantly depending on the logic you want to implement(the character is falling? then he should be in a falling state, etc..).   
 
 The main principle of the state component is that the parent class(Character) is not in charge of changing the movement state. The change is coming from other sources(inputs, physic state, entering the trigger, etc...). It's really important not touching movement in the character class. Try to change the state ```changeMovement(MovementEnum movement)``` in ***state-related classes***.    
@@ -33,12 +32,10 @@ Changes movement state. You should use this method only in classes that implemen
 `void cleanUp()`    
 Before changing the movement state we need to set all attributes that were set in the Set Up cycle to the default values.
 
-
 ***
 
 ## AbstractMovement
 There is an abstract class with a basic constructor to get values from the characters and a rotation method which you can override. For your movement class try to extend this class if it goes well with the class you want to create.
-
 
 ***
 
@@ -46,3 +43,14 @@ There is an abstract class with a basic constructor to get values from the chara
 In the standard definition of state design patterns, when we change the state, we create a new one. It's not a problem in a normal app, but it's a big problem in Unity because of the garbage collector. The solution is to initialize all of the movements and put them in a dictionary so later we can get them by a key, which is an enum.  There is another problem with that because of a dictionary with an enum as a key produces a lot of garbage as well, that's why I had to implement a custom enum comparator. [You can find more on this topic here](https://stackoverflow.com/questions/1189144/c-sharp-non-boxing-conversion-of-generic-enum-to-int)   
 
 When you are creating a new movement class, don't forget to initialize it in a start/awake method of a  character class, create an enum, and put that into a movement dictionary of the character.  
+
+## Resumen: Creating your own movement class 
+To create your movement class you should follow the next steps:
+1. Create a class inside `character\movement` folder
+2. Extend *AbstractMovement* or implement *IMovement*
+3. Override methods that you need
+4. Create an instance of that class in the character start/awake method
+5. Add new movement name to the *MovementEnum*
+6. Put new movement to the dictionary   
+
+That's pretty much it, be careful when you change the state!
