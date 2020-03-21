@@ -38,3 +38,11 @@ Before changing the movement state we need to set all attributes that were set i
 
 ## AbstractMovement
 There is an abstract class with a basic constructor to get values from the characters and a rotation method which you can override. For your movement class try to extend this class if it goes well with the class you want to create.
+
+
+***
+
+## Movement Enum
+In the standard definition of state design patterns, when we change the state, we create a new one. It's not a problem in a normal app, but it's a big problem in Unity because of the garbage collector. The solution is to initialize all of the movements and put them in a dictionary so later we can get them by a key, which is an enum.  There is another problem with that because of a dictionary with an enum as a key produces a lot of garbage as well, that's why I had to implement a custom enum comparator. [You can find more on this topic here](https://stackoverflow.com/questions/1189144/c-sharp-non-boxing-conversion-of-generic-enum-to-int)   
+
+When you are creating a new movement class, don't forget to initialize it in a start/awake method of a  character class, create an enum, and put that into a movement dictionary of the character.  
