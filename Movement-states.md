@@ -44,6 +44,8 @@ In the standard definition of state design patterns, when we change the state, w
 
 When you are creating a new movement class, don't forget to initialize it in a start/awake method of a  character class, create an enum, and put that into a movement dictionary of the character.  
 
+*** 
+
 ## Resumen: Creating your own movement class 
 To create your movement class you should follow the next steps:
 1. Create a class inside `character\movement` folder
