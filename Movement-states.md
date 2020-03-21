@@ -13,7 +13,7 @@ The main principle of the state component is that the parent class(Character) is
 # Lifecycle
 Every movement has 3 stages of the life cycle to make it easier to set attributes(set animations, rigidbody attributes, change camera, etc...) inside every state and then set them to default ones. 
 ## Set up
-`void setUp()`
+`void setUp()`    
 Set the attributes you need for this state. Usually, here you should put animation bools, rigidbody attributes, character attributes, etc.. for this specific state.   
 Typical cases:
 * Disabling gravity, adding gravity scale
@@ -22,6 +22,13 @@ Typical cases:
 * Changing camera perspective
 * etc..
 ## Move
+`void move(Vector3 direction) `
 The main move method which is called every fixed update tick. It doesn't have a lot of mystery, takes the``Vector3 Direction` and moves the character as you want.   
 ***Important***: don't use any input/camera related stuff here. You should pass the direction where you want your character to move, so the direction should be calculated in a different class(ICameraDirection for the player).   
 Don't forget to add rotation and update animator attributes if you need to do it every frame.
+## Change movement
+`changeMovement(MovementEnum movement) `  
+Changes movement state. You should use this method only in classes that implement IMovement
+## Clean up
+`void cleanUp()`    
+Before changing the movement state we need to set all attributes that were set in the Set Up cycle to the default values.
