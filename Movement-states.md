@@ -32,3 +32,7 @@ Changes movement state. You should use this method only in classes that implemen
 ## Clean up
 `void cleanUp()`    
 Before changing the movement state we need to set all attributes that were set in the Set Up cycle to the default values.
+
+
+## AbstractMovement
+There is an abstract class with a basic constructor to get values from the characters and a rotation method which you can override. For your movement class try to extend this class if it goes well with the class you want to create.
