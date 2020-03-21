@@ -7,10 +7,3 @@
 # Movement
 [Movement State](https://github.com/mikhomak/Erbium/wiki/Movement-states)   
 
-[Lifecycles]()   
-
-[IMovement and AbstractMovement]()   
-
-[Movement Enum]()   
-
-[Resumen: create your own movement]()   
