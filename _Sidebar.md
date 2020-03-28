@@ -6,7 +6,7 @@
 [FAQ]()   
 
 # Character
-[ICharacter]()
+[ICharacter](https://github.com/mikhomak/Erbium/wiki/Character)
 
 # Movement
 [Movement State](https://github.com/mikhomak/Erbium/wiki/Movement-states)   
