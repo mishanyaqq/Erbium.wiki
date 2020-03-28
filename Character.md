@@ -6,8 +6,18 @@ The class that implements ICharacter is a "container" facade class - it has refe
 
 ***
 
-## Character GameObject
+# Character GameObject
 
+As we can see to work properly game objets require:
+* ICharacter class
+* Rigidbody
+* Stats
+
+
+
+***
+
+#Script Components
 
 ## Stats
 
