@@ -17,7 +17,7 @@ As we can see to work properly character requires the following monobehaviour sc
 * Collider
 
 ICharacter class requires the following classes:
-* [IMovement](https://github.com/mikhomak/Erbium/wiki/Movement-states) - movement
+* [**IMovement**](https://github.com/mikhomak/Erbium/wiki/Movement-states) - movement
 * IAnimatorFacade - animatorFacade
 * IMovementDirection - movementDirection
 * IHealthComponent - healthComponent
