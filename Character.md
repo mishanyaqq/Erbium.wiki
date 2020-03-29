@@ -10,10 +10,19 @@ The class that implements ICharacter is a "container" facade class - it has refe
 
 ![Character Components](https://raw.githubusercontent.com/mikhomak/Images/master/Erbium/Player%20Game%20Object/CharacterComponents.PNG)   
 
-As we can see to work properly character requires:
+As we can see to work properly character requires the following monobehaviour scripts/components:
 * ICharacter class
 * Rigidbody
 * Stats
+* Collider
+
+ICharacter class requires the following classes:
+* [IMovement](https://github.com/mikhomak/Erbium/wiki/Movement-states)
+* IAnimatorFacade
+* IMovementDirection
+* IHealthComponent
+* IArmour
+* IAttackManager
 
 
 ## Recomended GameObject Structure
