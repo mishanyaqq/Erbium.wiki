@@ -7,11 +7,18 @@ The class that implements ICharacter is a "container" facade class - it has refe
 ***
 
 # Character GameObject
-![Character Components](https://raw.githubusercontent.com/mikhomak/Images/master/Erbium/Player%20Game%20Object/CharacterComponents.PNG)
-As we can see to work properly game objets require:
+
+![Character Components](https://raw.githubusercontent.com/mikhomak/Images/master/Erbium/Player%20Game%20Object/CharacterComponents.PNG)   
+
+As we can see to work properly character requires:
 * ICharacter class
 * Rigidbody
 * Stats
+
+
+## Recomended GameObject Structure
+![Character GameObject](https://raw.githubusercontent.com/mikhomak/Images/master/Erbium/Player%20Game%20Object/PlayerGO.PNG)    
+
 
 
 
