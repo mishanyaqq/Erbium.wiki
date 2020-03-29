@@ -21,7 +21,7 @@ Typical cases:
 * Changing camera perspective
 * etc..
 ## Move
-`void move(Vector3 direction) `
+`void move(Vector3 direction) `     
 The main move method which is called every fixed update tick. It doesn't have a lot of mystery, takes the``Vector3 Direction` and moves the character as you want.   
 ***Important***: don't use any input/camera related stuff here. You should pass the direction where you want your character to move, so the direction should be calculated in a different class(ICameraDirection for the player).   
 Don't forget to add rotation and update animator attributes if you need to do it every frame.
