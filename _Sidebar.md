@@ -3,6 +3,8 @@
 
 [Philosophy behind erbium](https://github.com/mikhomak/Erbium/wiki/Philosophy-behind-Erbium)   
 
+[Interfaces as behaviours](https://github.com/mikhomak/Erbium/wiki/Interfaces-as-behaviours)
+
 [FAQ]()   
 
 # Character
