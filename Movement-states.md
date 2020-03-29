@@ -32,6 +32,12 @@ Changes movement state. You should use this method only in classes that implemen
 `void cleanUp()`    
 Before changing the movement state we need to set all attributes that were set in the Set Up cycle to the default values.
 
+
+### Example
+Let's see the flow of a falling change state. Let's imagine that the character is walking off the cliff and starts falling. We have to check every frame if the player is on the ground. If he is not then we have to change the state to *midairMovement*. But it's important to remember to call the *cleanup* and *setup* methods. That's why we invoke *changeMovement* in the **ICharacter** class.
+
+![Falling flow](https://raw.githubusercontent.com/mikhomak/Images/master/Erbium/Movement/FallingDiagram.png)
+
 ***
 
 ## AbstractMovement
