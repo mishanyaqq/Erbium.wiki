@@ -13,7 +13,7 @@ The class that implements ICharacter is a "container" facade class - it has refe
 ### As we can see to work properly character requires the following monobehaviour scripts/components:
 * **ICharacter class**
 * **Rigidbody**
-* **Stats**
+* [**Stats**](https://github.com/mikhomak/Erbium/wiki/Character#stats)
 * **Collider**
 
 ## Attributes 
