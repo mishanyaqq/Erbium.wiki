@@ -22,4 +22,4 @@ Here the definition is different from the first one. As we can from this movemen
 # Last words
 The idea was to speed up the process of debugging, searching and implementing new movement states. It's not necessary that the behaivour for an interface will be the same in every class(maybe in one class before a character falls it takes damage or whatever) but just looking at the definition we can have an idea of the class and it makes us ask questions about the class we are about creating: can we jump? can we fall? can the character rotate? can character change Y-axis? so on and so forth   
 
-I have an idea to create a helper class for the most frequent behaviours. Example - `Fallbale - a class that implement IFallable and checks if the character is on the ground, if not, change the state to Midair `
+I have an idea to create a helper class for the most frequent behaviours. Example - `Fallbale - a class that implements IFallable and checks if the character is on the ground, if not, change the state to Midair `
