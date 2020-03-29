@@ -48,4 +48,6 @@ I recommend that you use that structure for building your character:
 
 # Stats
 
+![Stats](https://raw.githubusercontent.com/mikhomak/Images/master/Erbium/Player%20Game%20Object/Stats.PNG)
+
 Stats is the class that contains all the stats of the character(health, speed, jump force, etc...)
