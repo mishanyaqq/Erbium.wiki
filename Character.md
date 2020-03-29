@@ -20,12 +20,12 @@ The class that implements ICharacter is a "container" facade class - it has refe
 ![Character Attributes](https://raw.githubusercontent.com/mikhomak/Images/master/Erbium/Player%20Game%20Object/PlayerAttributes.PNG)   
 
 ### ICharacter class requires the following classes:
-* [**IMovement**](https://github.com/mikhomak/Erbium/wiki/Movement-states) - movement
-* **IAnimatorFacade** - animatorFacade
-* **IMovementDirection** - movementDirection
-* **IHealthComponent** - healthComponent
-* **IArmour** - armour
-* **IAttackManager** - attackManager
+* [**IMovement**](https://github.com/mikhomak/Erbium/wiki/Movement-states) - current movement state. In charge of moving the character
+* **IAnimatorFacade** - the layer to communicate with the animtor
+* **IMovementDirection** - the class that combines input with the camera to control the direction the player is moving
+* **IHealthComponent** - in charge of dealing with taking damage
+* **IArmour** - calculates the taken damage based on the armour
+* **IAttackManager** - controls the attacking logic of the character
 
 ### Other attributes:
 * **CameraView cameraView** - camera enum to change movementDirection
