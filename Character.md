@@ -37,12 +37,12 @@ The class that implements ICharacter is a "container" facade class - it has refe
 ![Character GameObject](https://raw.githubusercontent.com/mikhomak/Images/master/Erbium/Player%20Game%20Object/PlayerGO.PNG)    
 
 I recommend that you use that structure for building your character:
-* Player  - ICharacter, Stats, Rigidbody, Physical Collider
-    * Mesh - Animator, IAnimatorStateFacade, IChatacterAnimator
-        * Skeleton mesh
-    * Hurtboxes 
-        * Head - Hurtbox, Trigger Collider
-        * Body - Hurtbox, Trigger Collider
+* **Player**  - ICharacter, Stats, Rigidbody, Physical Collider
+    * **Mesh** - Animator, IAnimatorStateFacade, IChatacterAnimator
+        * **Skeleton mesh**
+    * **Hurtboxes** 
+        * **Head** - Hurtbox, Trigger Collider
+        * **Body** - Hurtbox, Trigger Collider
 
 ***
 
