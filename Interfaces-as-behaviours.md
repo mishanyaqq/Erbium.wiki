@@ -12,6 +12,9 @@ Just by looking at the definition when can tell what this movement can do. Let's
 * **IFallable** - so we can see that from that movement we can fall. **We are not obligated to create the same behaviour for every class that implements IFallable, it just helps us understand the possibles behaviour that class can do**. 
 * **IJumpable** - alright, we can jump while being in this state.
 
+![Crouching movement](https://raw.githubusercontent.com/mikhomak/Images/master/Erbium/Interfaces%20as%20a%20behaviour/IFallable.PNG)   
+Those interfaces are simple and usually have one or two methods to obligate us to create the functionality of this behaviour
+
 And now, by only reading the class definition, we have an idea of what this movement is capable of. Let's have a look at another example   
 
 ![Crouching movement](https://raw.githubusercontent.com/mikhomak/Images/master/Erbium/Interfaces%20as%20a%20behaviour/attacking.PNG)   
