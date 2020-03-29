@@ -1,7 +1,7 @@
 # Interfaces as behaviours
 
 ## Initial purpose
-When I was working with movement states I reached the point where I needed to implement some generic behaviour(is the character able to jump in this state, is the character able to fall in this state and so on...). I didn't want to implement those behaviours to *AbstractMovement* because I want this class to be light and be well-rounded but those behaviours are meant to me be customizable for every state.
+When I was working on the movement states I reached the point where I needed to implement some generic behaviour(is the character able to jump in this state, is the character able to fall in this state and so on...). I didn't want to implement those behaviours in *AbstractMovement* because I want this class to be light and be well-rounded but those behaviours are meant to me be customizable for every state.
 
 ## Example
 
@@ -22,4 +22,4 @@ Here the definition is different from the first one. As we can from this movemen
 # Last words
 The idea was to speed up the process of debugging, searching and implementing new movement states. It's not necessary that the behaivour for an interface will be the same in every class(maybe in one class before a character falls it takes damage or whatever) but just looking at the definition we can have an idea of the class and it makes us ask questions about the class we are about creating: can we jump? can we fall? can the character rotate? can character change Y-axis? so on and so forth   
 
-I have an idea to create a helper class for the most frequent behaviours. Example - `Fallbale - a class that implements IFallable and checks if the character is on the ground, if not, change the state to Midair `
+I have an idea to create a helper class for the most frequent behaviours. Example - `Fallbale - a class that implements IFallable and checks if the character is on the ground if not, change the state to Midair `
