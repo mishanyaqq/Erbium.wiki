@@ -46,9 +46,6 @@ I recommend that you use that structure for building your character:
 
 ***
 
-# Script Components
+# Stats
 
-## Stats
-
-
-All the stats(from health to speed, gravity, so on...) have to be in Stat class
+Stats is the class that contains all the stats of the character(health, speed, jump force, etc...)
