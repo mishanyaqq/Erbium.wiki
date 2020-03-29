@@ -17,12 +17,17 @@ As we can see to work properly character requires the following monobehaviour sc
 * Collider
 
 ICharacter class requires the following classes:
-* [IMovement](https://github.com/mikhomak/Erbium/wiki/Movement-states)
-* IAnimatorFacade
-* IMovementDirection
-* IHealthComponent
-* IArmour
-* IAttackManager
+* [IMovement](https://github.com/mikhomak/Erbium/wiki/Movement-states) - movement
+* IAnimatorFacade - animatorFacade
+* IMovementDirection - movementDirection
+* IHealthComponent - healthComponent
+* IArmour - armour
+* IAttackManager - attackManager
+
+Other attributes:
+* FastEnumIntEqualityComparer<MovementEnum> FastEnumIntEqualityComparer - Optimized enum comparator for the Dictionary .Learn more in [IMovement](https://github.com/mikhomak/Erbium/wiki/Movement-states) page
+* Dictionary<MovementEnum, IMovement> movements  - every possible movement states. Learn more in [IMovement](https://github.com/mikhomak/Erbium/wiki/Movement-states) page
+* CameraView cameraView - camera enum to change movementDirection
 
 
 ## Recomended GameObject Structure
