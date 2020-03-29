@@ -10,13 +10,16 @@ The class that implements ICharacter is a "container" facade class - it has refe
 
 ![Character Components](https://raw.githubusercontent.com/mikhomak/Images/master/Erbium/Player%20Game%20Object/CharacterComponents.PNG)   
 
-As we can see to work properly character requires the following monobehaviour scripts/components:
+### As we can see to work properly character requires the following monobehaviour scripts/components:
 * **ICharacter class**
 * **Rigidbody**
 * **Stats**
 * **Collider**
 
-ICharacter class requires the following classes:
+## Attributes 
+![Character Attributes](https://raw.githubusercontent.com/mikhomak/Images/master/Erbium/Player%20Game%20Object/PlayerAttributes.PNG)   
+
+### ICharacter class requires the following classes:
 * [**IMovement**](https://github.com/mikhomak/Erbium/wiki/Movement-states) - movement
 * **IAnimatorFacade** - animatorFacade
 * **IMovementDirection** - movementDirection
@@ -24,7 +27,7 @@ ICharacter class requires the following classes:
 * **IArmour** - armour
 * **IAttackManager** - attackManager
 
-Other attributes:
+### Other attributes:
 * **FastEnumIntEqualityComparer<MovementEnum> FastEnumIntEqualityComparer** - Optimized enum comparator for the Dictionary .Learn more in [IMovement](https://github.com/mikhomak/Erbium/wiki/Movement-states) page
 * **Dictionary<MovementEnum, IMovement> movements**  - every possible movement states. Learn more in [IMovement](https://github.com/mikhomak/Erbium/wiki/Movement-states) page
 * **CameraView cameraView** - camera enum to change movementDirection
