@@ -5,7 +5,7 @@ When I was working on the movement states I reached the point where I needed to 
 
 ## Example
 
-I came up with an idea to create some interface that describes **what this class is able to do**
+I came up with an idea to create some interfaces that describe **what this class is able to do**
 ![Crouching movement](https://raw.githubusercontent.com/mikhomak/Images/master/Erbium/Interfaces%20as%20a%20behaviour/coruching.PNG)    
 Just by looking at the definition when can tell what this movement can do. Let's have a deeper look into that
 * **AbstractMovemet** - well okay, it's a movement class, not really a subject of the interfaces here
