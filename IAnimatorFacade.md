@@ -9,7 +9,7 @@ There are two interfaces that are being used:
 |![IAnimatorFacade](https://raw.githubusercontent.com/mikhomak/Images/master/Erbium/Animators/IAnimatorFacade.PNG)   | ![ICharacterAnimator](https://raw.githubusercontent.com/mikhomak/Images/master/Erbium/Animators/ICharacterAnimator.PNG)  |
 
 
-IAnamtorFacade **can have** logic, ICharacterAnimator only **transfers** parameters to the animator.    
+### IAnamtorFacade **can have** logic, ICharacterAnimator only **transfers** parameters to the animator.    
 
 
 Let's have a look at how we set landing animation. 
