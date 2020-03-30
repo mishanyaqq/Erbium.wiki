@@ -21,7 +21,7 @@
 
 # Camera
 
-[Cameras](https://github.com/mikhomak/Erbium/wiki/Cameras)
+[Cameras](https://github.com/mikhomak/Erbium/wiki/Camera)
 
 [Camera manager](https://github.com/mikhomak/Erbium/wiki/Camera-Manager)
 
