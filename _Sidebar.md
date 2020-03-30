@@ -15,6 +15,6 @@
 
 [Interfaces as behaviours](https://github.com/mikhomak/Erbium/wiki/Interfaces-as-behaviours)
 
-# Animatons
+# Animations 
 
 [IAnimatorFacade](https://github.com/mikhomak/Erbium/wiki/IAnimatorFacade)
