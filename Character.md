@@ -2,7 +2,7 @@
 ICharacter is the principal interface for the characters. It's a parent of one interface- **IPhysicalCharacter** which is the character that uses Rigidbody for the movement in the world.   
 From now on we are going to refer to the Physical Character.
 
-The class that implements ICharacter is a "container" facade class - it has references to all the other classes and, if you implement a new component to the class and you need, for example IAttackManager, you should get it *from the ICharacter class* and store the references in your component.
+The class that implements ICharacter is a "container" facade class - it has references to all the other classes and, if you implement a new component to the class and you need, for example IAttackManager, you should get it *from the ICharacter class* and store the references in your component.    
 ![Character GameObject](https://raw.githubusercontent.com/mikhomak/Images/master/Erbium/Player%20Game%20Object/ICharacter.PNG)   
 
 
