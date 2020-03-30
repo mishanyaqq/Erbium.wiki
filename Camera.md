@@ -10,8 +10,9 @@ I created 3 example cameras:
 * Side view
 * Top-down view
  
-You can find them in `Resources\Prefabs\Cameras`
-![Camera Prefabs](https://raw.githubusercontent.com/mikhomak/Images/master/Erbium/Camera/CameraPrefabs.PNG)   
+You can find them in `Resources\Prefabs\Cameras`    
+![Camera Prefabs](https://raw.githubusercontent.com/mikhomak/Images/master/Erbium/Camera/CameraPrefabs.PNG)
+## Adding the camera    
 To add the camera you have to follow these steps:
 * Add MainCamera prefab to the scene
 * Add [CameraManager]() prefab tp the scene
