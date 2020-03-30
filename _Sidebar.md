@@ -14,3 +14,7 @@
 [Movement State](https://github.com/mikhomak/Erbium/wiki/Movement-states)   
 
 [Interfaces as behaviours](https://github.com/mikhomak/Erbium/wiki/Interfaces-as-behaviours)
+
+# Animatons
+
+[IAnimatorFacade](https://github.com/mikhomak/Erbium/wiki/IAnimatorFacade)
