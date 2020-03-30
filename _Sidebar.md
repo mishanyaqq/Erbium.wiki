@@ -21,7 +21,7 @@
 
 # Camera
 
-[Cameras](https://github.com/mikhomak/Erbium/wiki/IAnimatorFacade)
+[Cameras](https://github.com/mikhomak/Erbium/wiki/Cameras)
 
 [Camera manager](https://github.com/mikhomak/Erbium/wiki/Camera-Manager)
 
