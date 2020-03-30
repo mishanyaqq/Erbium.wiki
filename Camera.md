@@ -15,7 +15,7 @@ You can find them in `Resources\Prefabs\Cameras`
 ## Adding the camera    
 To add the camera you have to follow these steps:
 * Add MainCamera prefab to the scene
-* Add [CameraManager]() prefab tp the scene
+* Add [CameraManager](https://github.com/mikhomak/Erbium/wiki/Camera-Manager) prefab tp the scene
 * Add camera prefab you want to the scene
 * Configure your camera so it will follow the player   
 ![Camera Prefabs](https://raw.githubusercontent.com/mikhomak/Images/master/Erbium/Camera/FollowPlayer.PNG)
