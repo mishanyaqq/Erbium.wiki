@@ -18,3 +18,9 @@
 # Animations 
 
 [IAnimatorFacade](https://github.com/mikhomak/Erbium/wiki/IAnimatorFacade)
+
+# Camera
+
+[Cameras](https://github.com/mikhomak/Erbium/wiki/IAnimatorFacade)
+
+[IMovementDirection](https://github.com/mikhomak/Erbium/wiki/IAnimatorFacade)
