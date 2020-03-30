@@ -3,6 +3,8 @@ ICharacter is the principal interface for the characters. It's a parent of one i
 From now on we are going to refer to the Physical Character.
 
 The class that implements ICharacter is a "container" facade class - it has references to all the other classes and, if you implement a new component to the class and you need, for example IAttackManager, you should get it *from the ICharacter class* and store the references in your component.
+![Character GameObject](https://raw.githubusercontent.com/mikhomak/Images/master/Erbium/Player%20Game%20Object/ICharacter.PNG)   
+
 
 ***
 
@@ -32,6 +34,8 @@ The class that implements ICharacter is a "container" facade class - it has refe
 * **FastEnumIntEqualityComparer<MovementEnum> FastEnumIntEqualityComparer** - Optimized enum comparator for the Dictionary .Learn more in [IMovement page](https://github.com/mikhomak/Erbium/wiki/Movement-states) 
 * **Dictionary<MovementEnum, IMovement> movements**  - every possible movement states. Learn more in [IMovement page](https://github.com/mikhomak/Erbium/wiki/Movement-states) 
 
+## Getters
+Make sure that all the classes that you need in your components(movement, health, animator, etc...) you get from the ICharacter. That's why the character has mainly only getters. It makes easier to control the dependencies and can remove possible bugs.
 
 
 ## Recomended GameObject Structure
