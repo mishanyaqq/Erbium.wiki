@@ -10,6 +10,8 @@
 # Character
 [ICharacter](https://github.com/mikhomak/Erbium/wiki/Character)
 
+[Health component](https://github.com/mikhomak/Erbium/wiki/Health-Component)
+
 # Movement
 [Movement State](https://github.com/mikhomak/Erbium/wiki/Movement-states)   
 
