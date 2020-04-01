@@ -25,4 +25,4 @@
 
 [Camera manager](https://github.com/mikhomak/Erbium/wiki/Camera-Manager)
 
-[IMovementDirection](https://github.com/mikhomak/Erbium/wiki/IAnimatorFacade)
+[IMovementDirection](https://github.com/mikhomak/Erbium/wiki/Movement-Direction)
