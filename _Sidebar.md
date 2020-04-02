@@ -12,12 +12,17 @@
 
 [Health component](https://github.com/mikhomak/Erbium/wiki/Health-Component)
 
+
 # Movement
 [Movement State](https://github.com/mikhomak/Erbium/wiki/Movement-states)   
 
 [Interfaces as behaviours](https://github.com/mikhomak/Erbium/wiki/Interfaces-as-behaviours)
 
-[Armour]()
+[Armour](https://github.com/mikhomak/Erbium/wiki/Armour)
+
+[Damage](https://github.com/mikhomak/Erbium/wiki/Damage)
+
+[AttackManager](https://github.com/mikhomak/Erbium/wiki/Damage)
 
 # Animations 
 
