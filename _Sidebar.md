@@ -38,3 +38,5 @@
 [Damage](https://github.com/mikhomak/Erbium/wiki/Damage)
 
 [HurtBox]()
+
+[Hitbox]()
