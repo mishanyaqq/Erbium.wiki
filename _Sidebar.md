@@ -14,10 +14,6 @@
 
 [Armour](https://github.com/mikhomak/Erbium/wiki/Armour)
 
-[Damage](https://github.com/mikhomak/Erbium/wiki/Damage)
-
-[AttackManager](https://github.com/mikhomak/Erbium/wiki/Damage)
-
 # Movement
 
 [Movement State](https://github.com/mikhomak/Erbium/wiki/Movement-states)   
@@ -35,3 +31,10 @@
 [Camera manager](https://github.com/mikhomak/Erbium/wiki/Camera-Manager)
 
 [IMovementDirection](https://github.com/mikhomak/Erbium/wiki/Movement-Direction)
+ 
+# Attack
+[Attack Manager](https://github.com/mikhomak/Erbium/wiki/Damage)
+
+[Damage](https://github.com/mikhomak/Erbium/wiki/Damage)
+
+[HurtBox]()
