@@ -1,0 +1,1 @@
+Attack Manager controls all the attack logic.
