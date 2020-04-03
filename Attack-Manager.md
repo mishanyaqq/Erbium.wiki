@@ -8,4 +8,9 @@ Let's examine the IAttackManager interface:
 * ResetCombo - resets combo to 0. If we didn't press the attack button in time, the combo will be reset. This method is called from the Animation trigger. 
 * GetCurrentCombo - returns the current combo amount
 * CreateDamageInfo - create a [damage](https://github.com/mikhomak/Erbium/wiki/Damage) for each attack. It's being created for every animation so we can have different damage amount for every combo attack.   
+
+***
+
+# Combo
+ 
 ![ComboSystem](https://raw.githubusercontent.com/mikhomak/Images/master/Erbium/Attack/Combo%20System.PNG)   
