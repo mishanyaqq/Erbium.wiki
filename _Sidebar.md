@@ -33,7 +33,7 @@
 [IMovementDirection](https://github.com/mikhomak/Erbium/wiki/Movement-Direction)
  
 # Attack
-[Attack Manager](https://github.com/mikhomak/Erbium/wiki/Damage)
+[Attack Manager](https://github.com/mikhomak/Erbium/wiki/Attack-Manager)
 
 [Damage](https://github.com/mikhomak/Erbium/wiki/Damage)
 
