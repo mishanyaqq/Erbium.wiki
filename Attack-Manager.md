@@ -34,6 +34,8 @@ Be aware, because this method is being called **when the transition starts!!!**
 ![combo transition](https://raw.githubusercontent.com/mikhomak/Images/master/Erbium/Attack/comboTransition.PNG)
 
 ## Reset combo
-If we didn't press the button for the attack in a combo gap, the combo is resetting and the state is being changed. When the combo is being reset? Each animation has to have a special trigger - [finishTimeForCombo from AnimationStateFacade]()
-![reset trigger](https://github.com/mikhomak/Images/blob/master/Erbium/Attack/sideKickTrigger.PNG)
+If we didn't press the button for the attack in a combo gap, the combo is resetting and the state is being changed. When the combo is being reset? Each animation has to have a special trigger - [finishTimeForCombo from AnimationStateFacade]()    
+![reset trigger](https://raw.githubusercontent.com/mikhomak/Images/master/Erbium/Attack/butterfyKickTrigger.PNG)    
 **Be careful, the transition or the to the next combo attack should end before the reset combo trigger**
+![reset trigger](https://raw.githubusercontent.com/mikhomak/Images/master/Erbium/Attack/butterflyKickTransition.PNG)    
+![reset trigger](https://raw.githubusercontent.com/mikhomak/Images/master/Erbium/Attack/butterflyKickTransitionBeforeTrigger.PNG)    
