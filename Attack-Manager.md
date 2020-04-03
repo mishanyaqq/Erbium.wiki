@@ -44,3 +44,9 @@ If we didn't press the button for the attack in a combo gap, the combo is resett
 
 # Combo Gap    
 So after we went through the combo triggers, let's define the combo gap. A combo gap is a moment between the moment when the transition of the attack animation starts and when this animation has a **reset trigger**
+
+### Start of the combo gap
+![Combo gap start 1](https://raw.githubusercontent.com/mikhomak/Images/master/Erbium/Attack/comboGapStart1.PNG)    
+![Combo gap start 2](https://raw.githubusercontent.com/mikhomak/Images/master/Erbium/Attack/comboGapStart2.PNG)    
+### End of the combo gap
+![End of the combo gap](https://raw.githubusercontent.com/mikhomak/Images/master/Erbium/Attack/butterfyKickTrigger.PNG)
