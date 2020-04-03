@@ -21,7 +21,11 @@ We will use animations of unity closely with code to achieve this effect.
 
 To simplify the animation transitions we use the Sub-State machine. As you can see from every attack animation we can go to the upper level. It happens when we don't press any attack button while the character is in the combo gap. If we do press the attack button in the combo gap we transfer to the next combo attack depending on the attack we pressed(fast or strong)   
 
-## State Combo attack
+***
+
+# State Combo attack
+
+## Add combo
 
 Before we dive into the combo gap let's see have a look at the animation state of each attack. If you didn't see about [AnimatinoState]() please have a look at it before continuing.   
 We are only interested in the `enter method`. It adds combo to the animator manager and creates the current damage info for the current damage for the attack manager.   
@@ -29,3 +33,7 @@ Be aware, because this method is being called **when the transition starts!!!**
 ![transition](https://github.com/mikhomak/Images/blob/master/Erbium/Attack/Transition.PNG)    
 ![combo transition](https://raw.githubusercontent.com/mikhomak/Images/master/Erbium/Attack/comboTransition.PNG)
 
+## Reset combo
+If we didn't press the button for the attack in a combo gap, the combo is resetting and the state is being changed. When the combo is being reset? Each animation has to have a special trigger   
+![reset trigger](https://github.com/mikhomak/Images/blob/master/Erbium/Attack/sideKickTrigger.PNG)
+**Be careful, the transition or the to the next combo attack should end before the reset combo trigger**
