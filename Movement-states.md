@@ -1,5 +1,5 @@
 # Movement state 
-Movement is the most important part of Erbium. I used [state design pattern(https://sourcemaking.com/design_patterns/state) so it's much easier to control the current movement and to switch between them.
+Movement is the most important part of Erbium. I used [state design pattern](https://sourcemaking.com/design_patterns/state) so it's much easier to control the current movement and to switch between them.
 
 The character has a movement component, which is changing constantly depending on the logic you want to implement(the character is falling? then he should be in a falling state, etc..).   
 
