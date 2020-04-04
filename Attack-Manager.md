@@ -62,9 +62,7 @@ But they are deactivated. We need to activate them during the animation
 
 ![Hitbox animation](https://raw.githubusercontent.com/mikhomak/Images/master/Erbium/Attack/hitboxesAnimation.PNG)    
 
-We can modify the trigger collider(size, offset, so on...) during the animation. Don't forget to disable it at the end.    
-
-![hitbox animation](https://raw.githubusercontent.com/mikhomak/Images/master/Erbium/Attack/hitboxesAnimation.PNG)     
+We can modify the trigger collider(size, offset, so on...) during the animation. Don't forget to disable it at the end.       
 
 ![activated hitbox](https://raw.githubusercontent.com/mikhomak/Images/master/Erbium/Attack/HitboxesActivated.PNG)
 
