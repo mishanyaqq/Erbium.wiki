@@ -69,3 +69,6 @@ We can modify the trigger collider(size, offset, so on...) during the animation.
 When the hitbox registers the hit(more in [hitbox]()) we check if that's a hurtbox. If it is, then we pass hurtbox to the character([IDamageDealer]()), which is passing it to the attack manager. Attack manager then takes the current damage info and calls the `takeDamage` with the damage info from the hurtbox that was passed. It seems a little bit complicated but I hope this graph will help you understand the flow:    
 
 ![damage flow](https://raw.githubusercontent.com/mikhomak/Images/master/Erbium/Attack/damageFlow.png)
+
+### Why do we have to pass hurtbox through character?
+The purpose of it was to store and add more logic(for example: calculate all the hits for a specific hurtbox, upgrade character after some amount of hitx, so on...). I decided to keep it here, although it's possible to delete the character layer and pass it directly to the attack manager.
