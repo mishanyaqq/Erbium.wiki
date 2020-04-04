@@ -37,6 +37,6 @@
 
 [Damage](https://github.com/mikhomak/Erbium/wiki/Damage)
 
-[HurtBox]()
+[Hurtbox](https://github.com/mikhomak/Erbium/wiki/Hurtbox)
 
 [Hitbox]()
