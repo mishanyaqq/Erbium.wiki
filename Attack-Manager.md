@@ -53,7 +53,7 @@ During this time we can continue the combo
 ***
 
 # Dealing damage
-So, how does the character deal damage? First, please see [Hurtbox]() and [Hitbox]() before continuing.   
+So, how does the character deal damage? First, please see [Hurtbox](https://github.com/mikhomak/Erbium/wiki/Hurtbox) and [Hitbox]() before continuing.   
 The attack manager has **currentDamageInfo** which is being changed every time [the attack animation starts](https://github.com/mikhomak/Erbium/wiki/Attack-Manager#add-combo) which will be the damage if the character hits something. How do we know when we hit something? In we look into the game object structure we will find hitbox objects   
 
 ![Hitboxes](https://raw.githubusercontent.com/mikhomak/Images/master/Erbium/Attack/HitboxedGO.PNG)   
