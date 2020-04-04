@@ -49,3 +49,22 @@ During this time we can continue the combo
 ![Combo gap start 2](https://raw.githubusercontent.com/mikhomak/Images/master/Erbium/Attack/comboGapStart2.PNG)    
 ### End of the combo gap
 ![End of the combo gap](https://raw.githubusercontent.com/mikhomak/Images/master/Erbium/Attack/butterfyKickTrigger.PNG)
+ 
+***
+
+# Dealing damage
+So, how does the character deal damage? First, please see [Hurtbox]() and [Hitbox]() before continuing.   
+The attack manager has **currentDamageInfo** which is being changed every time [the attack animation starts](https://github.com/mikhomak/Erbium/wiki/Attack-Manager#add-combo) which will be the damage if the character hits something. How do we know when we hit something? In we look into the game object structure we will find hitbox objects   
+
+![Hitboxes](https://raw.githubusercontent.com/mikhomak/Images/master/Erbium/Attack/HitboxedGO.PNG)   
+
+But they are deactivated. We need to activate them during the animation   
+
+![Hitbox animation](https://raw.githubusercontent.com/mikhomak/Images/master/Erbium/Attack/hitboxesAnimation.PNG)    
+
+We can modify the trigger collider(size, offset, so on...) during the animation. Don't forget to disable it at the end.    
+
+![hitbox animation](https://raw.githubusercontent.com/mikhomak/Images/master/Erbium/Attack/hitboxesAnimation.PNG)     
+
+![activated hitbox](https://raw.githubusercontent.com/mikhomak/Images/master/Erbium/Attack/HitboxesActivated.PNG)
+
