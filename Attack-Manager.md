@@ -66,3 +66,5 @@ We can modify the trigger collider(size, offset, so on...) during the animation.
 
 ![activated hitbox](https://raw.githubusercontent.com/mikhomak/Images/master/Erbium/Attack/HitboxesActivated.PNG)
 
+When the hitbox registers the hit(more in [hitbox]()) we check if that's a hurtbox. If it is, then we pass hurtbox to the character([IDamageDealer]()), which is passing it to the attack manager. Attack manager then takes the current damage info and calls the `takeDamage` with the damage info from the hurtbox that was passed. It seems a little bit complicated but I hope this graph will help you understand the flow:
+
