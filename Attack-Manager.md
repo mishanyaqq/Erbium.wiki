@@ -43,7 +43,8 @@ If we didn't press the button for the attack in a combo gap, the combo is resett
 ***
 
 # Combo Gap    
-So after we went through the combo triggers, let's define the combo gap. A combo gap is a moment between the moment when the transition of the attack animation starts and when this animation has a **reset trigger**
+So after we went through the combo triggers, let's define the combo gap. A combo gap is a moment between the start of the transition of the animation and when the animation has a **reset trigger**   
+During this time we can continue the combo
 
 ### Start of the combo gap
 ![Combo gap start 1](https://raw.githubusercontent.com/mikhomak/Images/master/Erbium/Attack/comboGapStart1.PNG)    
