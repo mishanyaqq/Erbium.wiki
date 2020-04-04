@@ -18,11 +18,13 @@
 
 [Movement State](https://github.com/mikhomak/Erbium/wiki/Movement-states)   
 
-[Interfaces as behaviours](https://github.com/mikhomak/Erbium/wiki/Interfaces-as-behaviours)
+[Interfaces as behaviors](https://github.com/mikhomak/Erbium/wiki/Interfaces-as-behaviours)
 
 # Animations 
 
 [IAnimatorFacade](https://github.com/mikhomak/Erbium/wiki/IAnimatorFacade)
+
+[Animator state facade](https://github.com/mikhomak/Erbium/wiki/Animator-State-Facade)
 
 # Camera
 
