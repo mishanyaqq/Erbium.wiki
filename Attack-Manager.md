@@ -32,7 +32,7 @@ Be aware, because this method is being called **when the transition starts!!!**
 
 ## Reset combo
 
-If we didn't press the button for the attack in a combo gap, the combo is resetting and the state is being changed. When the combo is being reset? Each animation has to have a special trigger - [finishTimeForCombo from AnimationStateFacade]()    
+If we didn't press the button for the attack in a combo gap, the combo is resetting and the state is being changed. When the combo is being reset? Each animation has to have a special trigger - [finishTimeForCombo from AnimationStateFacade](https://github.com/mikhomak/Erbium/wiki/Animator-State-Facade)    
 ![reset trigger](https://raw.githubusercontent.com/mikhomak/Images/master/Erbium/Attack/butterfyKickTrigger.PNG)    
 **Be careful, the transition of the to the next combo attack should end before the reset combo trigger**
 ![reset trigger](https://raw.githubusercontent.com/mikhomak/Images/master/Erbium/Attack/butterflyKickTransition.PNG)    
