@@ -42,12 +42,12 @@ Make sure that all the classes that you need in your components(movement, health
 ![Character GameObject](https://raw.githubusercontent.com/mikhomak/Images/master/Erbium/Player%20Game%20Object/PlayerGO.PNG)    
 
 I recommend that you use that structure for building your character:
-* **Player**  - ICharacter, Stats, Rigidbody, Physical Collider
-    * **Mesh** - Animator, IAnimatorStateFacade, IChatacterAnimator
+* **Player**  - ICharacter, [Stats](https://github.com/mikhomak/Erbium/wiki/Character#stats), Rigidbody, Physical Collider
+    * **Mesh** - Animator, [IAnimatorStateFacade, IChatacterAnimator](https://github.com/mikhomak/Erbium/wiki/IAnimatorFacade)
         * **Skeleton mesh**
     * **Hurtboxes** 
-        * **Head** - Hurtbox, Trigger Collider
-        * **Body** - Hurtbox, Trigger Collider
+        * **Head** - [Hurtbox](https://github.com/mikhomak/Erbium/wiki/Hurtbox), Trigger Collider
+        * **Body** - [Hurtbox](https://github.com/mikhomak/Erbium/wiki/Hurtbox), Trigger Collider
 
 ***
 
