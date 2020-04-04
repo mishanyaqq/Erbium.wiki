@@ -37,6 +37,8 @@
 
 [Damage](https://github.com/mikhomak/Erbium/wiki/Damage)
 
+[Damage dealer](https://github.com/mikhomak/Erbium/wiki/Damage-Dealer)
+
 [Hurtbox](https://github.com/mikhomak/Erbium/wiki/Hurtbox)
 
 [Hitbox](https://github.com/mikhomak/Erbium/wiki/Hitbox)
