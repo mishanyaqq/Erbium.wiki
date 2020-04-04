@@ -6,6 +6,7 @@ Create a child empty game object from your character. Then create children hurtb
 
 
 ## Requieres:
+![player head hurtbox](https://raw.githubusercontent.com/mikhomak/Images/master/Erbium/Hurtbox/playerHeadHurtbox.PNG)    
 ![Components](https://raw.githubusercontent.com/mikhomak/Images/master/Erbium/Hurtbox/HurtboxComponents.PNG)
 * Trigger collider
 * IHurtbox 
