@@ -30,5 +30,5 @@ Let's check this example. For every attack animation, we have to create a state 
 
 ![combo attack state](https://raw.githubusercontent.com/mikhomak/Images/master/Erbium/AnimatorState/comboAttackingData.PNG)
 
-# Credit
+# Credits
 I found this idea from [this amazing dude - Roundbeargames Choi](https://www.youtube.com/channel/UCAoJgVzDHnFDOQwC42raByg)
