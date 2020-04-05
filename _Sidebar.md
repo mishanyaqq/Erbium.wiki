@@ -1,11 +1,10 @@
 # Overview
 [About](https://github.com/mikhomak/Erbium/wiki)   
 
-[Getting started]()
+[Getting started](https://github.com/mikhomak/Erbium/wiki/Getting-started)
 
 [Philosophy behind erbium](https://github.com/mikhomak/Erbium/wiki/Philosophy-behind-Erbium)   
 
-[FAQ]()   
 
 # Character
 [Character](https://github.com/mikhomak/Erbium/wiki/Character)
