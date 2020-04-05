@@ -12,9 +12,19 @@ It has three main methods:
 * **OnStateExist** - executes while exiting   
 Each animator has a list of `StateData`  which are executing in each stage.   
 
+## State Data
 ![code](https://raw.githubusercontent.com/mikhomak/Images/master/Erbium/AnimatorState/stateData.PNG)   
 
+To add a state data to the list of base state data you first need to create it:   
 
+![create state](https://raw.githubusercontent.com/mikhomak/Images/master/Erbium/AnimatorState/create%20state%20attack.PNG)   
+
+Then add the parameters you need:   
+
+![combo attack parameters](https://raw.githubusercontent.com/mikhomak/Images/master/Erbium/AnimatorState/combo%20attack.PNG)
+
+
+## Example - attack
 
 
 # Credit
