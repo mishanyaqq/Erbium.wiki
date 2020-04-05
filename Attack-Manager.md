@@ -24,7 +24,7 @@ To simplify the animation transitions we use the Sub-State machine. As you can s
 
 ## Add combo
 
-Before we dive into the combo gap let's see have a look at the animation state of each attack. If you didn't check AnimatinoState [please have a look at it before continuing]().   
+Before we dive into the combo gap let's see have a look at the animation state of each attack. If you didn't check AnimatinoState [please have a look at it before continuing](https://github.com/mikhomak/Erbium/wiki/Animation-State-Base).   
 We are only interested in the `enter method`. It adds combo to the animator manager and creates the current damage info for the current damage for the attack manager.   
 Be aware, because this method is being called **when the transition starts!!!**    
 ![transition](https://github.com/mikhomak/Images/blob/master/Erbium/Attack/Transition.PNG)    
