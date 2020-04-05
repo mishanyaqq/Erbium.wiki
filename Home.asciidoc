@@ -2,6 +2,7 @@ Welcome to the Erbium!
 
 Erbium is an open-source framework for creating new third-person characters and physics-based mechanics.    
 
-[Getting started](https://github.com/mikhomak/Erbium/wiki/Character)
+
+https://github.com/mikhomak/Erbium/wiki/Getting-started[Getting started]
 
 Feel free to contact me or create issues/pull requests for anything you would like to see/change
