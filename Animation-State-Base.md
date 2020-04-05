@@ -26,6 +26,9 @@ Then add the parameters you need:
 
 ## Example - attack
 
+Let's check this example. For every attack animation, we have to create a state because each attack should have its own damage and damage type.   
+
+![combo attack state](https://raw.githubusercontent.com/mikhomak/Images/master/Erbium/AnimatorState/comboAttackingData.PNG)
 
 # Credit
 I found this idea from [this amazing dude - Roundbeargames Choi](https://www.youtube.com/channel/UCAoJgVzDHnFDOQwC42raByg)
