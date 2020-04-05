@@ -26,6 +26,8 @@
 
 [Animator state facade](https://github.com/mikhomak/Erbium/wiki/Animator-State-Facade)
 
+[Animaton states](https://github.com/mikhomak/Erbium/wiki/Animation-State-Base)
+
 # Camera
 
 [Cameras](https://github.com/mikhomak/Erbium/wiki/Camera)
