@@ -1,7 +1,7 @@
 # Overview
 [About](https://github.com/mikhomak/Erbium/wiki)   
 
-![Getting started]()
+[Getting started]()
 
 [Philosophy behind erbium](https://github.com/mikhomak/Erbium/wiki/Philosophy-behind-Erbium)   
 
