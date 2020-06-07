@@ -8,8 +8,8 @@ When I was working on the movement states I reached the point where I needed to 
 I came up with an idea to create some interfaces that describe **what this class is able to do**
 ![Crouching movement](https://raw.githubusercontent.com/mikhomak/Images/master/Erbium/Interfaces%20as%20a%20behaviour/coruching.PNG)    
 Just by looking at the definition when can tell what this movement can do. Let's have a deeper look into that
-* **AbstractMovemet** - well okay, it's a movement class, not really a subject of the interfaces here
-* **IFallable** - so we can see that from that movement we can fall. **We are not obligated to create the same behaviour for every class that implements IFallable, it just helps us understand the possible behavioures that class can do**. 
+* **AbstractMovemet** - well okay, it's a movement class, not really a subject of the interest here
+* **IFallable** - so we can see that from that movement we can fall. **We are not obligated to create the same behaviour for every class that implements IFallable, it just helps us understand the possible behaviours that class can do**. 
 * **IJumpable** - alright, we can jump while being in this state.
 
 ![Crouching movement](https://raw.githubusercontent.com/mikhomak/Images/master/Erbium/Interfaces%20as%20a%20behaviour/IFallable.PNG)   
